@@ -1,8 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:hive_flutter/hive_flutter.dart';
 import 'package:provider/provider.dart';
-import '  providers/employee_provider.dart';
-import '  screens/home_screen.dart';
+
 import 'models/employee_model.dart';
 import 'providers/employee_provider.dart';
 import 'screens/home_screen.dart';
@@ -28,10 +27,10 @@ class MyApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
+      debugShowCheckedModeBanner: false,
       title: 'Employee Management',
       theme: ThemeData(primarySwatch: Colors.blue),
       home: const HomeScreen(),
     );
   }
 }
-
